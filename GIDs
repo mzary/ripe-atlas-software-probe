@@ -1,0 +1,13 @@
+diff --git a/GIDs b/GIDs
+index 0c19593fb7..a34564b75c 100644
+--- a/GIDs
++++ b/GIDs
+@@ -480,7 +480,7 @@ keydb:*:536:
+ valkey:*:537:
+ # free: 538
+ # free: 539
+-# free: 540
++ripe-atlas:*:540:
+ ipfixcol2:*:541:
+ _flowd:*:542:
+ ejabberd:*:543:
